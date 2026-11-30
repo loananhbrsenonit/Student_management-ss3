@@ -1,0 +1,24 @@
+use student_management;
+describe students;
+select*from classes;
+describe classes;
+
+insert into classes (class_name, description)
+values ('CNTT K01', 'Lop cong nghe thong tin');
+
+select*from classes;
+insert into students
+(full_name, date_of_birthday, gender, email, class_id)
+values
+('Nguyen Van An', '2004-05-12', 'Nam', 'an@gmail.com', 1),
+('Tran Thi Binh', '2004-08-20', 'Nu', 'binh@gnail,com', 1),
+('Le Van Cuong', '2003-11-15', 'Nam', null, 1),
+('Pham Thi Dung', '2004-02-10', 'Nu', 'dung@gmail.com', 1),
+('Hoang Van Em', '2003-07-25', 'Nam', 'em@gmail.com', 1);
+
+select*from students;
+select student_id, full_name, email
+from students;
+
+
+
